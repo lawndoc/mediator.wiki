@@ -1,0 +1,1 @@
+The mediator server is written in pure python, but it does require that you deploy it on a Linux/Unix host with the 'cat' command available.
